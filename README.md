@@ -1,4 +1,3 @@
-# The Velvet Palm Studio, Florida demo website
+# QMC Beauty and Wellness Demo Website
 
-Demo one page website built by Habtech for The Velvet Palm Studio, Florida.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built for QMC Beauty and Wellness (Gaa-Akanbi, Ilorin) by Habtech. Not the live website.
